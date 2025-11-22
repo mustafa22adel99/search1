@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+
+        <title>Advanced Search</title>
+        <link href="a_style.css" rel="stylesheet">
+
+    </head>
+    <body>
+        
+        <header>
+
+            <img src="image/google.png" alt="google logo">
+            <div class="links">
+              <a href="index.html">Search</a>
+              <a href="image.html">Image Search</a>
+            </div>
+            
+          </header>
+          <h2>Advanced Shearch</h2>
+
+          <div class="line"></div>
+
+          <div id="s">
+
+            <form action="https://www.google.com/search" method="GET">
+            
+              <label class="item" style="margin-bottom: 20px; font-size:20px" for="1">Find pades with..</label>
+            <p class="item"></p>
+            <span class="item">To do this in the search box.</span>
+            
+
+              <label class="item" for="1">all these words:</label>
+            <input class="item" id="1" type="text" name="as_q">
+            <p class="item">Type the important words: <span>tri-colour rat terrier</span></p>
+            
+            
+            <label class="item" for="2">this exact word or phrase:</label>
+            <input class="item" id="2" type="text" name="as_epq">
+            <p class="item">Put exact words in quotes: <span>"rat terrier"</span></p>
+            
+
+            <label class="item" for="3">any of these words:</label>
+            <input class="item" id="3" type="text" name="as_oq">
+            <p class="item">Type OR between all the words you want: <span>miniature OR standard</span></p> 
+            
+
+            <label class="item" for="4">none of these words:</label>
+            <input class="item" id="4" type="text" name="as_eq">
+            <p class="item">Put a minus sign just before words that you don't want: <span>-rodent, -"Jack Russell"</span></p>
+
+                <p></p>
+
+            <div id="d-submit" style="width:auto; align-items: center">
+                <button id="submit" type="submit" value="Advanced Search">Advanced Search</button>
+            </div>
+
+        </form>
+
+        <div class="line"></div>
+
+
+    </div>
+
+    </body>
+</html>
